@@ -1,0 +1,11 @@
+C:\Users\X\Desktop\Estructura de datos\Matriz\bin\Debug\Matriz.exe.config
+C:\Users\X\Desktop\Estructura de datos\Matriz\bin\Debug\Matriz.exe
+C:\Users\X\Desktop\Estructura de datos\Matriz\bin\Debug\Matriz.pdb
+C:\Users\X\Desktop\Estructura de datos\Matriz\obj\Debug\Matriz.csproj.AssemblyReference.cache
+C:\Users\X\Desktop\Estructura de datos\Matriz\obj\Debug\Matriz.Form1.resources
+C:\Users\X\Desktop\Estructura de datos\Matriz\obj\Debug\Matriz.Properties.Resources.resources
+C:\Users\X\Desktop\Estructura de datos\Matriz\obj\Debug\Matriz.csproj.GenerateResource.cache
+C:\Users\X\Desktop\Estructura de datos\Matriz\obj\Debug\Matriz.csproj.CoreCompileInputs.cache
+C:\Users\X\Desktop\Estructura de datos\Matriz\obj\Debug\Matriz.exe
+C:\Users\X\Desktop\Estructura de datos\Matriz\obj\Debug\Matriz.pdb
+C:\Users\X\Desktop\Estructura de datos\Matriz\obj\Debug\Matriz.exe.config
